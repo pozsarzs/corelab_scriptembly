@@ -1,0 +1,42 @@
+{
+  "name": "corelab-scriptembly",
+  "displayName": "CoreLAB scriptembly",
+  "description": "Control language for CoreLAB application",
+  "version": "0.0.1",
+  "icon": "images/application-x-corelab-scriptembly.png",
+  "author": "Pozsar Zsolt",
+  "publisher": "pozsarzs",
+  "license": "MIT",
+  "homepage": "https://pozsarzs.github.io/corelab",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pozsarzs/corelab_scriptembly.git"
+    },
+  "engines": {
+    "vscode": "^1.97.0"
+  },
+  "galleryBanner": {
+        "color": "#261d45",
+        "theme": "dark"
+    },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "scriptembly",
+      "aliases": ["CoreLAB scriptembly", "scriptembly"],
+      "extensions": [""],
+      "configuration": "./language-configuration.json"
+    }],
+    "snippets": [{
+      "language": "scriptembly",
+      "path": "./snippets/scriptembly.json"
+    }],
+    "grammars": [{
+      "language": "scriptembly",
+      "scopeName": "source.scriptembly",
+      "path": "./syntaxes/scriptembly.tmLanguage.json"
+    }]
+  }
+}
